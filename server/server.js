@@ -1,6 +1,10 @@
 const express = require('express');
 const cors = require('cors');
 const dotenv = require('dotenv');
+
+// Load env vars first
+dotenv.config();
+
 const connectDB = require('./config/db');
 
 // Route files
@@ -10,9 +14,6 @@ const reviews = require('./routes/reviewRoutes');
 const cart = require('./routes/cartRoutes');
 const orders = require('./routes/orderRoutes');
 const payment = require('./routes/paymentRoutes');
-
-// Load env vars
-dotenv.config();
 
 // Connect to database
 connectDB();
